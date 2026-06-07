@@ -187,8 +187,6 @@ The `.pbix` file connects to `powerbi_master_final.csv` and uses the CNA brand t
 | Explainability | shap |
 | Visualization | matplotlib, seaborn, plotly |
 | BI / Reporting | Microsoft Power BI |
-| Documents | Microsoft Word (.docx) |
-
 ---
 
 ## Requirements
